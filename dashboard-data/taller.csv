@@ -1,6 +1,6 @@
 ﻿fecha,orden_trabajo,centro_trabajo,estado_ot,empleado,puesto,departamento,qty_planificada,qty_producida,avance_pct,duracion_esperada_min,duracion_real_min,minutos_empleado_hoy,ot_fecha_inicio,ot_fecha_fin,emp_fecha_inicio,emp_fecha_fin,actualizado
-2026-12-01,SEM/MO/02198 - Escaldado/descongelado,ESCALDADO,En progreso,Sin registro hoy,,,3006.0,0.0,0.0,529.6,139.7,0,2026-11-30 20:35,2026-12-02 08:49,,,2026-12-01 11:00:48
-2026-12-01,SEM/MO/02198 - Despulpado y refinado,PULPEADO,En progreso,Sin registro hoy,,,3006.0,0.0,0.0,501.0,139.7,0,2026-11-30 20:35,2026-12-02 08:21,,,2026-12-01 11:00:48
-2026-12-01,SEM/MO/02198 - Pasteurizado,PASTEURIZACIÓN,En progreso,Sin registro hoy,,,3006.0,0.0,0.0,363.7,209.9,0,2026-11-30 20:34,2026-12-01 15:03,,,2026-12-01 11:00:48
-2026-12-01,SEM/MO/02198 - Envasado Manual,ENVASADO MANUAL,En progreso,Sin registro hoy,,,3006.0,0.0,0.0,180.4,132.1,0,2026-11-30 21:53,2026-12-01 11:00,,,2026-12-01 11:00:48
-2026-12-01,SEM/MO/02016 - Homogenizado,HOMOGENIZACIÓN,Terminada,TANDALLA TIPANLUISA LUIS GERMAN,OPERADOR DE PRODUCCIÓN,PRODUCCION,18500.0,22978.0,124.2,228.1,623.9,150.0,2026-11-10 09:05,2026-11-11 16:45,2026-12-03 07:35,2026-12-03 10:05,2026-12-01 11:00:48
+2026-12-01,SEM/MO/02198 - Escaldado/descongelado,ESCALDADO,En progreso,Sin registro hoy,,,3006.0,0.0,0.0,529.6,139.7,0,2026-11-30 20:35,2026-12-02 08:49,,,2026-12-01 11:30:53
+2026-12-01,SEM/MO/02198 - Despulpado y refinado,PULPEADO,En progreso,Sin registro hoy,,,3006.0,0.0,0.0,501.0,139.7,0,2026-11-30 20:35,2026-12-02 08:21,,,2026-12-01 11:30:53
+2026-12-01,SEM/MO/02198 - Pasteurizado,PASTEURIZACIÓN,En progreso,Sin registro hoy,,,3006.0,0.0,0.0,363.7,209.9,0,2026-11-30 20:34,2026-12-01 15:03,,,2026-12-01 11:30:53
+2026-12-01,SEM/MO/02198 - Envasado Manual,ENVASADO MANUAL,En progreso,Sin registro hoy,,,3006.0,0.0,0.0,180.4,132.1,0,2026-11-30 21:53,2026-12-01 11:00,,,2026-12-01 11:30:53
+2026-12-01,SEM/MO/02016 - Homogenizado,HOMOGENIZACIÓN,Terminada,TANDALLA TIPANLUISA LUIS GERMAN,OPERADOR DE PRODUCCIÓN,PRODUCCION,18500.0,22978.0,124.2,228.1,623.9,150.0,2026-11-10 09:05,2026-11-11 16:45,2026-12-03 07:35,2026-12-03 10:05,2026-12-01 11:30:53
