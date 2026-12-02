@@ -437,15 +437,19 @@ function renderParadas(filas) {
     sub.textContent = '';
     return;
   }
-  // Agrupar por lote
+  // Agrupar por lote + producto: un mismo lote puede cubrir productos distintos
+  // (p. ej. tomate de árbol y pulpa de guayaba bajo el mismo código de lote).
   const porLote = {};
   filas.forEach(r => {
     const l = r.lote || '—';
-    if (!porLote[l]) porLote[l] = [];
-    porLote[l].push(r);
+    const clave = `${l}||${r.producto || ''}`;
+    if (!porLote[clave]) porLote[clave] = [];
+    porLote[clave].push(r);
   });
-  sub.textContent = `${Object.keys(porLote).length} lote${Object.keys(porLote).length>1?'s':''}  · ${filas.length} parada${filas.length>1?'s':''}`;
-  lista.innerHTML = Object.entries(porLote).map(([lote, paradas]) => {
+  const nLotes = new Set(filas.map(r => r.lote || '—')).size;
+  sub.textContent = `${nLotes} lote${nLotes>1?'s':''}  · ${filas.length} parada${filas.length>1?'s':''}`;
+  lista.innerHTML = Object.values(porLote).map((paradas) => {
+    const lote = paradas[0]?.lote || '—';
     const prod = paradas[0]?.producto || '';
     const paradasHtml = paradas
       .sort((a,b) => parseFloat(a.num_parada||0) - parseFloat(b.num_parada||0))
