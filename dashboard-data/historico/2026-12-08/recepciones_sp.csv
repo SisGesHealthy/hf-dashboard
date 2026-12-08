@@ -1,4 +1,5 @@
 ﻿id_recepcion,hora_llegada,hora_cierre,fruta,total_neto_kg,proveedor,observaciones,brix,ph,acidez,obs_calidad,actualizado
-10812.0,2026-12-08 06:49,2026-12-08 07:55,TOMATE DE ÁRBOL 4CM-MP00241,1456.0,Esteban Israel Garces,Se reciben 70 envases de tomate de árbol 4cm.,10.2,3.98,0.0,,2026-12-08 23:01:01
-20812.0,2026-12-08 08:38,2026-12-08 08:41,MORA TIPO B-MP00036,307.0,Oscar Jimenez,Se reciben 10 envases de mora tipo b.,6.8,2.83,1.92,,2026-12-08 23:01:01
-40812.0,2026-12-08 17:09,2026-12-08 17:11,MOTA GUANÁBANA-MP00028,285.0,Minfarms,Se reciben 7 envases de mota guanábana.,16.9,3.71,0.92,,2026-12-08 23:01:01
+10812.0,2026-12-08 06:49,2026-12-08 07:55,TOMATE DE ÁRBOL 4CM-MP00241,1456.0,Esteban Israel Garces,Se reciben 70 envases de tomate de árbol 4cm.,10.2,3.98,0.0,,2026-12-08 23:31:07
+20812.0,2026-12-08 08:38,2026-12-08 08:41,MORA TIPO B-MP00036,307.0,Oscar Jimenez,Se reciben 10 envases de mora tipo b.,6.8,2.83,1.92,,2026-12-08 23:31:07
+40812.0,2026-12-08 17:09,2026-12-08 17:11,MOTA GUANÁBANA-MP00028,285.0,Minfarms,Se reciben 7 envases de mota guanábana.,16.9,3.71,0.92,,2026-12-08 23:31:07
+30812.0,2026-12-08 18:10,2026-12-08 18:10,MANGO-MP00232,,Marcel Espinosa,,17.0,4.04,0.28,,2026-12-08 23:31:07
