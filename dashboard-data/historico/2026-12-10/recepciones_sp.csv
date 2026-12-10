@@ -1,4 +1,5 @@
 ﻿id_recepcion,hora_llegada,hora_cierre,fruta,total_neto_kg,proveedor,observaciones,brix,ph,acidez,obs_calidad,actualizado
-31012.0,2026-12-10 06:59,2026-12-10 07:09,FRUTILLA DESPITONADA PARA TOPPING-MP00154,805.0,José Miguel Llluglluna,Se reciben 35 envases de frutilla despitonada para topping.,8.0,3.41,0.0,,2026-12-10 20:00:48
-41012.0,2026-12-10 09:50,2026-12-10 12:58,MANGO-MP00232,10726.0,Marcel Espinosa,Se reciben 459 envases de mango.,14.2,3.82,0.45,,2026-12-10 20:00:48
-61012.0,2026-12-10 13:05,2026-12-10 13:05,NARANJILLA-MP00019,,Cristofer Aguilar,,7.3,3.03,1.34,,2026-12-10 20:00:48
+31012.0,2026-12-10 06:59,2026-12-10 07:09,FRUTILLA DESPITONADA PARA TOPPING-MP00154,805.0,José Miguel Llluglluna,Se reciben 35 envases de frutilla despitonada para topping.,8.0,3.41,0.0,,2026-12-10 20:30:47
+41012.0,2026-12-10 09:50,2026-12-10 12:58,MANGO-MP00232,10726.0,Marcel Espinosa,Se reciben 459 envases de mango.,14.2,3.82,0.45,,2026-12-10 20:30:47
+61012.0,2026-12-10 13:05,2026-12-10 15:21,NARANJILLA-MP00019,3407.0,Cristofer Aguilar,Se reciben 156 envases de naranjilla.,7.3,3.03,1.34,,2026-12-10 20:30:47
+51012.0,2026-12-10 15:25,2026-12-10 15:25,GUAYABA-MP00003,,Cristofer Aguilar,,8.4,4.17,0.33,,2026-12-10 20:30:47
