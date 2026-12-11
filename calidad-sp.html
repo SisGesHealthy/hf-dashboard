@@ -196,7 +196,8 @@
       padding: 3px 8px; flex-shrink: 0; min-width: 34px; text-align: center;
     }
     .parada-num.rep { background: #ff7043; }
-    .parada-row.superada { opacity: .45; }
+    .parada-row.superada .parada-campos,
+    .parada-row.superada .parada-resp { opacity: .5; }
     .par-leyenda { font-size: .65rem; color: #888; margin-left: auto; margin-right: 12px; white-space: nowrap; }
     .par-leyenda i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin: 0 4px 0 10px; background: var(--teal); }
     .par-leyenda i.corr { background: #ff7043; }
@@ -258,7 +259,7 @@
   <div class="sp-panel paradas">
     <div class="sp-panel-header">
       <div class="sp-panel-titulo">🧪 Paradas de control — Producto en proceso</div>
-      <div class="par-leyenda"><i></i>Parada<i class="corr"></i>Corrección (-C)</div>
+      <div class="par-leyenda"><i></i>Válida<i class="corr"></i>Anterior corregida</div>
       <div class="sp-panel-sub" id="par-sub"></div>
     </div>
     <div class="sp-lista-wrap">
@@ -486,7 +487,7 @@ function renderParadas(filas) {
         const encime = entero(p.num_encime);
         let etiqueta = `${entero(p.dia) || 1}.${p.num_parada ? entero(p.num_parada) : '?'}${encime ? `.${encime}` : ''}`;
         if (corr) etiqueta += `-C${numCorr[clave] = (numCorr[clave] || 0) + 1}`;
-        // Atenuada si hay una corrección posterior: la última es la que libera
+        // Naranja si hay una corrección posterior: la última es la válida y libera
         const superada = paradas[i+1] && esCorreccion(paradas[i+1]) && clavePar(paradas[i+1]) === clave;
         const campos = [
           p.brix       ? `<span class="p-campo">°Bx ${p.brix}</span>`      : '',
@@ -499,7 +500,7 @@ function renderParadas(filas) {
           p.observaciones ? `<span class="p-campo obs">💬 ${p.observaciones}</span>` : '',
         ].filter(Boolean).join('');
         return `<div class="parada-row${superada?' superada':''}">
-          <span class="parada-num${corr?' rep':''}">${etiqueta}</span>
+          <span class="parada-num${superada?' rep':''}">${etiqueta}</span>
           <div class="parada-campos">${campos || '<span style="color:#ccc;font-size:.58rem">Sin datos</span>'}</div>
           ${p.responsable ? `<span class="parada-resp">${p.responsable}</span>` : ''}
         </div>`;
