@@ -815,6 +815,33 @@ def extraer_recepciones_sp():
             reg_hoy = [i for i in reg_items
                        if (i.get("fields",{}).get("Fecha_produccion","") or "") >= hoy_utc_str]
             log.info(f"  Registros PP hoy: {len(reg_hoy)} de {len(reg_items)}")
+
+            # NumEncime: buscar el nombre interno de la columna por su nombre visible
+            col_encime = "NumEncime"
+            try:
+                cols = graph_get(token, f"{base}/{reg_guid}/columns").get("value", [])
+                col_encime = next((c["name"] for c in cols
+                                   if c.get("displayName") == "NumEncime"), col_encime)
+            except Exception as e:
+                log.warning(f"  ⚠ No se pudieron leer las columnas de Registros: {e}")
+
+            # Día de producción: posición de la fecha entre las fechas distintas
+            # del mismo lote + producto (usa todo el historial, no solo hoy)
+            def clave_lote(f):
+                return (str(f.get("Title") or "").strip(),
+                        str(f.get("COD_Producto") or "").strip())
+            fechas_lote = {}
+            for i in reg_items:
+                f = i.get("fields", {})
+                fecha = (f.get("Fecha_produccion") or "")[:10]
+                if fecha:
+                    fechas_lote.setdefault(clave_lote(f), set()).add(fecha)
+
+            def dia_prod(f):
+                fechas = sorted(fechas_lote.get(clave_lote(f), ()))
+                fecha = (f.get("Fecha_produccion") or "")[:10]
+                return fechas.index(fecha) + 1 if fecha in fechas else 1
+
             filas_reg = []
             for i in sorted(reg_hoy,
                             key=lambda x: (x.get("fields",{}).get("Title",""),
@@ -839,10 +866,14 @@ def extraer_recepciones_sp():
                     "observaciones":  nv("Observaciones"),
                     "fecha_produccion": (f.get("Fecha_produccion","") or "")[:10],
                     "actualizado":    ahora(),
+                    "id":             str(i.get("id") or ""),
+                    "dia":            dia_prod(f),
+                    "num_encime":     nv(col_encime),
                 })
             enc_reg = ["lote","producto","num_parada","brix","ph","acidez","recorrido",
                        "viscosidad","pct_fruta","ratio","responsable",
-                       "repeticion","observaciones","fecha_produccion","actualizado"]
+                       "repeticion","observaciones","fecha_produccion","actualizado",
+                       "id","dia","num_encime"]
             escribir_csv("registros_pp.csv", filas_reg, enc_reg)
         except Exception as e:
             log.warning(f"  ⚠ Error leyendo Registros: {e}")

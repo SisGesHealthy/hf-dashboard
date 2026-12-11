@@ -196,6 +196,10 @@
       padding: 3px 8px; flex-shrink: 0; min-width: 34px; text-align: center;
     }
     .parada-num.rep { background: #ff7043; }
+    .parada-row.superada { opacity: .45; }
+    .par-leyenda { font-size: .65rem; color: #888; margin-left: auto; margin-right: 12px; white-space: nowrap; }
+    .par-leyenda i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin: 0 4px 0 10px; background: var(--teal); }
+    .par-leyenda i.corr { background: #ff7043; }
     .parada-campos { display: flex; flex-wrap: wrap; gap: 5px; flex: 1; }
     .p-campo {
       font-size: .72rem; font-weight: 700; padding: 3px 9px;
@@ -254,6 +258,7 @@
   <div class="sp-panel paradas">
     <div class="sp-panel-header">
       <div class="sp-panel-titulo">🧪 Paradas de control — Producto en proceso</div>
+      <div class="par-leyenda"><i></i>Parada<i class="corr"></i>Corrección (-C)</div>
       <div class="sp-panel-sub" id="par-sub"></div>
     </div>
     <div class="sp-lista-wrap">
@@ -446,15 +451,43 @@ function renderParadas(filas) {
     if (!porLote[clave]) porLote[clave] = [];
     porLote[clave].push(r);
   });
+  // Repeticion = verdadero es una CORRECCIÓN (re-medición de la misma parada),
+  // igual que en la app Recepción y Liberación.
+  const esCorreccion = r => String(r.repeticion || '').toLowerCase() === 'true';
+  const entero = v => { const n = parseFloat(v); return Number.isFinite(n) ? Math.trunc(n) : 0; };
+  const clavePar = r => `${entero(r.dia) || 1}|${entero(r.num_parada)}|${entero(r.num_encime)}`;
+  const conteo = rs => {
+    const c = rs.filter(esCorreccion).length;
+    const n = rs.length - c;
+    const e = rs.filter(r => !esCorreccion(r) && entero(r.num_encime)).length;
+    return [
+      `${n} parada${n===1?'':'s'}`,
+      `${c} correcci${c===1?'ón':'ones'}`,
+      e ? `${e} encime${e===1?'':'s'}` : '',
+    ].filter(Boolean).join(' · ');
+  };
   const nLotes = new Set(filas.map(r => r.lote || '—')).size;
-  sub.textContent = `${nLotes} lote${nLotes>1?'s':''}  · ${filas.length} parada${filas.length>1?'s':''}`;
+  sub.textContent = `${nLotes} lote${nLotes>1?'s':''} · ${conteo(filas)}`;
   lista.innerHTML = Object.values(porLote).map((paradas) => {
     const lote = paradas[0]?.lote || '—';
     const prod = paradas[0]?.producto || '';
+    // Orden: día, parada, encime; la medición original antes que sus correcciones (por ID)
+    paradas.sort((a,b) =>
+      (entero(a.dia)||1) - (entero(b.dia)||1) ||
+      entero(a.num_parada) - entero(b.num_parada) ||
+      entero(a.num_encime) - entero(b.num_encime) ||
+      esCorreccion(a) - esCorreccion(b) ||
+      entero(a.id) - entero(b.id));
+    const numCorr = {};
     const paradasHtml = paradas
-      .sort((a,b) => parseFloat(a.num_parada||0) - parseFloat(b.num_parada||0))
-      .map(p => {
-        const rep = p.repeticion && p.repeticion !== '' && p.repeticion.toLowerCase() !== 'false';
+      .map((p, i) => {
+        const clave = clavePar(p);
+        const corr = esCorreccion(p);
+        const encime = entero(p.num_encime);
+        let etiqueta = `${entero(p.dia) || 1}.${p.num_parada ? entero(p.num_parada) : '?'}${encime ? `.${encime}` : ''}`;
+        if (corr) etiqueta += `-C${numCorr[clave] = (numCorr[clave] || 0) + 1}`;
+        // Atenuada si hay una corrección posterior: la última es la que libera
+        const superada = paradas[i+1] && esCorreccion(paradas[i+1]) && clavePar(paradas[i+1]) === clave;
         const campos = [
           p.brix       ? `<span class="p-campo">°Bx ${p.brix}</span>`      : '',
           p.ph         ? `<span class="p-campo">pH ${p.ph}</span>`          : '',
@@ -465,8 +498,8 @@ function renderParadas(filas) {
           p.ratio      ? `<span class="p-campo">R ${p.ratio}</span>`        : '',
           p.observaciones ? `<span class="p-campo obs">💬 ${p.observaciones}</span>` : '',
         ].filter(Boolean).join('');
-        return `<div class="parada-row">
-          <span class="parada-num${rep?' rep':''}">#${p.num_parada||'?'}</span>
+        return `<div class="parada-row${superada?' superada':''}">
+          <span class="parada-num${corr?' rep':''}">${etiqueta}</span>
           <div class="parada-campos">${campos || '<span style="color:#ccc;font-size:.58rem">Sin datos</span>'}</div>
           ${p.responsable ? `<span class="parada-resp">${p.responsable}</span>` : ''}
         </div>`;
@@ -475,7 +508,7 @@ function renderParadas(filas) {
       <div class="lote-cabecera">
         <span class="lote-num">${lote}</span>
         ${prod ? `<span class="lote-prod">📦 ${prod}</span>` : ''}
-        <span class="lote-count">${paradas.length} parada${paradas.length>1?'s':''}</span>
+        <span class="lote-count">${conteo(paradas)}</span>
       </div>
       <div class="paradas-lista">${paradasHtml}</div>
     </div>`;
