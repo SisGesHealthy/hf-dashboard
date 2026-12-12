@@ -1,10 +1,10 @@
 ﻿id_recepcion,hora_llegada,hora_cierre,fruta,total_neto_kg,proveedor,observaciones,brix,ph,acidez,obs_calidad,actualizado
-11112.0,2026-12-11 06:50,2026-12-11 06:51,FRUTILLA DESPITONADA PARA TOPPING-MP00154,621.0,José Miguel Lluglluna,Se reciben 28 envases de frutilla despitonada para topping.,7.4,3.46,0.0,,2026-12-12 02:30:58
-21112.0,2026-12-11 07:50,2026-12-11 07:53,FRUTILLA DESPITONADA PARA TOPPING-MP00154,428.0,Sergio Laguaquiza,Se reciben 30 envases de frutilla despitonada para topping.,7.9,3.59,0.0,,2026-12-12 02:30:58
-31112.0,2026-12-11 08:20,2026-12-11 08:42,MOTA GUANÁBANA-MP00028,1445.0,Pedro Diaz,Se reciben 29 envases de mota guanábana.,15.3,3.77,0.75,,2026-12-12 02:30:58
-61112.0,2026-12-11 11:38,2026-12-11 11:45,MORA TIPO B-MP00036,1106.0,Braulio Ronquillo,Se reciben 41 envases de mora tipo b.,7.8,2.8,2.17,,2026-12-12 02:30:58
-51112.0,2026-12-11 12:26,2026-12-11 12:30,MARACUYA EN PEPAS EXTERNA - MP00245,1006.0,Fripa,Se reciben 20 envases de maracuya en pepas externa.,13.8,3.52,2.94,,2026-12-12 02:30:58
-41112.0,2026-12-11 12:42,2026-12-11 13:07,MOTA GUANÁBANA-MP00028,4504.0,Fripa,Se reciben 90 envases de mota guanábana.,14.2,3.65,0.7,,2026-12-12 02:30:58
-71112.0,2026-12-11 14:55,2026-12-11 14:57,MORA DE CASTILLA-MP00016,295.0,Jaime Lisintuña,Se reciben 10 envases de mora de castilla.,9.7,2.95,2.03,,2026-12-12 02:30:58
-81112.0,2026-12-11 14:58,2026-12-11 14:59,MORA DE CASTILLA-MP00016,130.0,Edison Lisintuña,Se reciben 5 envases de mora de castilla.,7.3,2.82,2.18,,2026-12-12 02:30:58
-20812.0,2026-12-10 22:44,2026-12-11 15:10,MORA TIPO B-MP00036,,Oscar Jimenez,,6.8,2.83,1.92,,2026-12-12 02:30:58
+11112.0,2026-12-11 06:50,2026-12-11 06:51,FRUTILLA DESPITONADA PARA TOPPING-MP00154,621.0,José Miguel Lluglluna,Se reciben 28 envases de frutilla despitonada para topping.,7.4,3.46,0.0,,2026-12-12 03:01:05
+21112.0,2026-12-11 07:50,2026-12-11 07:53,FRUTILLA DESPITONADA PARA TOPPING-MP00154,428.0,Sergio Laguaquiza,Se reciben 30 envases de frutilla despitonada para topping.,7.9,3.59,0.0,,2026-12-12 03:01:05
+31112.0,2026-12-11 08:20,2026-12-11 08:42,MOTA GUANÁBANA-MP00028,1445.0,Pedro Diaz,Se reciben 29 envases de mota guanábana.,15.3,3.77,0.75,,2026-12-12 03:01:05
+61112.0,2026-12-11 11:38,2026-12-11 11:45,MORA TIPO B-MP00036,1106.0,Braulio Ronquillo,Se reciben 41 envases de mora tipo b.,7.8,2.8,2.17,,2026-12-12 03:01:05
+51112.0,2026-12-11 12:26,2026-12-11 12:30,MARACUYA EN PEPAS EXTERNA - MP00245,1006.0,Fripa,Se reciben 20 envases de maracuya en pepas externa.,13.8,3.52,2.94,,2026-12-12 03:01:05
+41112.0,2026-12-11 12:42,2026-12-11 13:07,MOTA GUANÁBANA-MP00028,4504.0,Fripa,Se reciben 90 envases de mota guanábana.,14.2,3.65,0.7,,2026-12-12 03:01:05
+71112.0,2026-12-11 14:55,2026-12-11 14:57,MORA DE CASTILLA-MP00016,295.0,Jaime Lisintuña,Se reciben 10 envases de mora de castilla.,9.7,2.95,2.03,,2026-12-12 03:01:05
+81112.0,2026-12-11 14:58,2026-12-11 14:59,MORA DE CASTILLA-MP00016,130.0,Edison Lisintuña,Se reciben 5 envases de mora de castilla.,7.3,2.82,2.18,,2026-12-12 03:01:05
+20812.0,2026-12-10 22:44,2026-12-11 15:10,MORA TIPO B-MP00036,,Oscar Jimenez,,6.8,2.83,1.92,,2026-12-12 03:01:05
