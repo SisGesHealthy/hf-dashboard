@@ -1,6 +1,6 @@
 ﻿id_recepcion,hora_llegada,hora_cierre,fruta,total_neto_kg,proveedor,observaciones,brix,ph,acidez,obs_calidad,actualizado
-21512.0,2026-12-15 08:40,2026-12-15 08:49,MORA TIPO B-MP00036,354.0,Oscar Jimenez,Se reciben 12 envases de mora tipo b.,6.8,2.75,1.89,,2026-12-15 23:01:07
-21512.0,2026-12-15 13:59,2026-12-15 14:02,MORA TIPO B-MP00036,,Oscar Jimenez,,6.8,2.75,1.89,,2026-12-15 23:01:07
-61512.0,2026-12-15 15:37,2026-12-15 15:38,FRUTILLA DESPITONADA PARA PICAR-MP00221,592.0,José Miguel Lluglluna,Se reciben 26 envases de frutilla despitonada para picar.,8.6,3.3,0.0,,2026-12-15 23:01:07
-71512.0,2026-12-15 16:24,2026-12-15 16:25,FRUTILLA DESPITONADA PARA PICAR-MP00221,251.0,Sergio Laguaquiza,Se reciben 17 envases de frutilla despitonada para picar.,8.0,3.3,0.0,,2026-12-15 23:01:07
-51512.0,2026-12-15 16:39,2026-12-15 16:39,ARANDANO-MP00034,638.0,Santiago Chiriboga,Se reciben 32 envases de arandano.,12.7,3.2,0.0,,2026-12-15 23:01:07
+21512.0,2026-12-15 08:40,2026-12-15 08:49,MORA TIPO B-MP00036,354.0,Oscar Jimenez,Se reciben 12 envases de mora tipo b.,6.8,2.75,1.89,,2026-12-15 23:31:00
+21512.0,2026-12-15 13:59,2026-12-15 14:02,MORA TIPO B-MP00036,,Oscar Jimenez,,6.8,2.75,1.89,,2026-12-15 23:31:00
+61512.0,2026-12-15 15:37,2026-12-15 15:38,FRUTILLA DESPITONADA PARA PICAR-MP00221,592.0,José Miguel Lluglluna,Se reciben 26 envases de frutilla despitonada para picar.,8.6,3.3,0.0,,2026-12-15 23:31:00
+71512.0,2026-12-15 16:24,2026-12-15 16:25,FRUTILLA DESPITONADA PARA PICAR-MP00221,251.0,Sergio Laguaquiza,Se reciben 17 envases de frutilla despitonada para picar.,8.0,3.3,0.0,,2026-12-15 23:31:00
+51512.0,2026-12-15 16:39,2026-12-15 16:39,ARANDANO-MP00034,638.0,Santiago Chiriboga,Se reciben 32 envases de arandano.,12.7,3.2,0.0,,2026-12-15 23:31:00
