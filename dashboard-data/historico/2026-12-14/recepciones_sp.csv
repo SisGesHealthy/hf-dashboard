@@ -1,7 +1,7 @@
 ﻿id_recepcion,hora_llegada,hora_cierre,fruta,total_neto_kg,proveedor,observaciones,brix,ph,acidez,obs_calidad,actualizado
-11412.0,2026-12-14 07:13,2026-12-14 09:40,MARACUYA-MP00014,9187.0,Yoffre Noguera,Se reciben 294 envases de maracuya.,14.4,3.04,3.11,,2026-12-15 03:30:54
-21412.0,2026-12-14 09:54,2026-12-14 10:01,MARACUYA-MP00014,954.0,CampoVivo,Se reciben 26 envases de maracuya.,15.8,2.97,2.68,,2026-12-15 03:30:54
-41412.0,2026-12-14 10:08,2026-12-14 10:22,FRUTILLA-MP00007,847.0,José Miguel Lluglluna,Se reciben 37 envases de frutilla.,9.0,3.52,0.76,Pocas fresas se encuentran picadas,2026-12-15 03:30:54
-31412.0,2026-12-14 10:37,2026-12-14 11:01,FRUTILLA-MP00007,984.0,Laura Enriquez,Se reciben 48 envases de frutilla.,8.4,3.42,0.84,,2026-12-15 03:30:54
-61412.0,2026-12-14 13:06,2026-12-14 13:10,MARACUYA EN PEPAS EXTERNA - MP00245,700.0,Fripa,Se reciben 14 envases de maracuya en pepas externa.,15.4,3.16,2.6,,2026-12-15 03:30:54
-51412.0,2026-12-14 13:29,2026-12-14 13:43,MOTA GUANÁBANA-MP00028,2250.0,Fripa,Se reciben 45 envases de mota guanábana.,15.2,3.78,0.96,,2026-12-15 03:30:54
+11412.0,2026-12-14 07:13,2026-12-14 09:40,MARACUYA-MP00014,9187.0,Yoffre Noguera,Se reciben 294 envases de maracuya.,14.4,3.04,3.11,,2026-12-15 04:00:50
+21412.0,2026-12-14 09:54,2026-12-14 10:01,MARACUYA-MP00014,954.0,CampoVivo,Se reciben 26 envases de maracuya.,15.8,2.97,2.68,,2026-12-15 04:00:50
+41412.0,2026-12-14 10:08,2026-12-14 10:22,FRUTILLA-MP00007,847.0,José Miguel Lluglluna,Se reciben 37 envases de frutilla.,9.0,3.52,0.76,Pocas fresas se encuentran picadas,2026-12-15 04:00:50
+31412.0,2026-12-14 10:37,2026-12-14 11:01,FRUTILLA-MP00007,984.0,Laura Enriquez,Se reciben 48 envases de frutilla.,8.4,3.42,0.84,,2026-12-15 04:00:50
+61412.0,2026-12-14 13:06,2026-12-14 13:10,MARACUYA EN PEPAS EXTERNA - MP00245,700.0,Fripa,Se reciben 14 envases de maracuya en pepas externa.,15.4,3.16,2.6,,2026-12-15 04:00:50
+51412.0,2026-12-14 13:29,2026-12-14 13:43,MOTA GUANÁBANA-MP00028,2250.0,Fripa,Se reciben 45 envases de mota guanábana.,15.2,3.78,0.96,,2026-12-15 04:00:50
