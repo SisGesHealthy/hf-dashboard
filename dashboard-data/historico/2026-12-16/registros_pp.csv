@@ -1,2 +1,4 @@
 ﻿lote,producto,num_parada,brix,ph,acidez,recorrido,viscosidad,pct_fruta,ratio,responsable,repeticion,observaciones,fecha_produccion,actualizado,id,dia,num_encime
-P13502601,UNILEVER  - SWIRL DE MORA 20 KG - UNILEVER,1.0,49.9,3.43,,13.3,2993.0,,,Samantha Fajardo,False,,2026-12-16,2026-12-16 14:31:02,892,1,
+P13502601,UNILEVER  - SWIRL DE MORA 20 KG - UNILEVER,1.0,49.9,3.43,,13.3,2993.0,,,Samantha Fajardo,False,,2026-12-16,2026-12-16 15:00:54,892,1,
+P23502601,UNILEVER  - SWIRL DE MORA 20 KG - UNILEVER,1.0,47.7,3.45,,,,,,Samantha Fajardo,False,Se hania añadido más pulpa en la formulación  por eso baja el brix,2026-12-16,2026-12-16 15:00:54,893,1,
+P23502601,UNILEVER  - SWIRL DE MORA 20 KG - UNILEVER,1.0,49.2,3.45,,13.7,2855.0,,,Samantha Fajardo,True,,2026-12-16,2026-12-16 15:00:54,894,1,
