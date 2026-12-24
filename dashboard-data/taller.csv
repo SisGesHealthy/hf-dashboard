@@ -1,4 +1,4 @@
 ﻿fecha,orden_trabajo,centro_trabajo,estado_ot,empleado,puesto,departamento,qty_planificada,qty_producida,avance_pct,duracion_esperada_min,duracion_real_min,minutos_empleado_hoy,ot_fecha_inicio,ot_fecha_fin,emp_fecha_inicio,emp_fecha_fin,actualizado
-2026-12-24,SEM/MO/02358 - Liberación ,LIMPIEZA,Lista,Sin registro hoy,,,500.0,0.0,0.0,38.4,30.0,0,2026-12-18 10:48,2026-12-18 11:18,,,2026-12-24 15:01:18
-2026-12-24,SEM/MO/02358 - Pasteurizado,PASTEURIZACIÓN,En progreso,Sin registro hoy,,,500.0,0.0,0.0,77.4,54.2,0,2026-12-17 17:42,2026-12-18 09:00,,,2026-12-24 15:01:18
-2026-12-24,SEM/MO/02358 - Envasado Manual,ENVASADO MANUAL,En progreso,Sin registro hoy,,,500.0,0.0,0.0,38.4,42.4,0,2026-12-17 18:27,2026-12-18 08:30,,,2026-12-24 15:01:18
+2026-12-24,SEM/MO/02358 - Liberación ,LIMPIEZA,Lista,Sin registro hoy,,,500.0,0.0,0.0,38.4,30.0,0,2026-12-18 10:48,2026-12-18 11:18,,,2026-12-24 15:23:35
+2026-12-24,SEM/MO/02358 - Pasteurizado,PASTEURIZACIÓN,En progreso,Sin registro hoy,,,500.0,0.0,0.0,77.4,54.2,0,2026-12-17 17:42,2026-12-18 09:00,,,2026-12-24 15:23:35
+2026-12-24,SEM/MO/02358 - Envasado Manual,ENVASADO MANUAL,En progreso,Sin registro hoy,,,500.0,0.0,0.0,38.4,42.3,0,2026-12-17 18:27,2026-12-18 08:30,,,2026-12-24 15:23:35
